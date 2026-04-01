@@ -7,7 +7,7 @@ Quantum Inquiry, Bakersfield, California, USA
 ORCID: [0009-0009-6344-5334](https://orcid.org/0009-0009-6344-5334)
 
 **Version:** 1.0.0
-**DOI:** [10.5281/zenodo.PENDING](https://doi.org/10.5281/zenodo.PENDING)
+**DOI:** [10.5281/zenodo.19369623](https://doi.org/10.5281/zenodo.19369623)
 **License:** CC BY-NC 4.0
 
 ---
@@ -246,7 +246,7 @@ Tisler, B. (2026). *Deterministic Document Review Protocol (DDRP) v0.2.0* [Softw
 
 European Parliament and Council of the European Union. (2024). *Regulation (EU) 2024/1689 of the European Parliament and of the Council laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)*. Official Journal of the European Union.
 
-Tisler, B. (2026). *Documentary Accountability Substrate (DAS)* [Specification]. Zenodo. https://doi.org/10.5281/zenodo.PENDING
+Tisler, B. (2026). *Documentary Accountability Substrate (DAS)* [Specification]. Zenodo. https://doi.org/10.5281/zenodo.19369623
 
 ---
 

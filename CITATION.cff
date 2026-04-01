@@ -10,7 +10,7 @@ version: 1.0.0
 date-released: 2026-04-01
 license: CC-BY-NC-4.0
 repository-code: "https://github.com/btisler-DS/documentary-accountability-substrate"
-doi: "10.5281/zenodo.PENDING"
+doi: "10.5281/zenodo.19369623"
 abstract: >
   Documentary Accountability Substrate (DAS) is a deterministic governance
   layer that transforms governing text into auditable obligation artifacts and

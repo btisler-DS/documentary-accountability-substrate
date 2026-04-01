@@ -1,7 +1,7 @@
 # Documentary Accountability Substrate (DAS)
 
 **Version:** 1.0.0
-**DOI:** [10.5281/zenodo.PENDING](https://doi.org/10.5281/zenodo.PENDING)
+**DOI:** [10.5281/zenodo.19369623](https://doi.org/10.5281/zenodo.19369623)
 **License:** [CC BY-NC 4.0](./LICENSE)
 **Author:** Bruce Tisler, Quantum Inquiry — ORCID [0009-0009-6344-5334](https://orcid.org/0009-0009-6344-5334)
 
