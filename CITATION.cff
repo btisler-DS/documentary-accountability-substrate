@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this specification, please cite it as below."
+title: "Documentary Accountability Substrate (DAS)"
+authors:
+  - family-names: Tisler
+    given-names: Bruce
+    affiliation: "Quantum Inquiry"
+    orcid: "https://orcid.org/0009-0009-6344-5334"
+version: 1.0.0
+date-released: 2026-04-01
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/btisler-DS/documentary-accountability-substrate"
+doi: "10.5281/zenodo.PENDING"
+abstract: >
+  Documentary Accountability Substrate (DAS) is a deterministic governance
+  layer that transforms governing text into auditable obligation artifacts and
+  preserves accountable chains of action across the lifecycle of AI system use.
+  This repository is the canonical white paper and specification for the DAS
+  architecture, comprising the Deterministic Document Review Protocol (DDRP)
+  and the Controlled Attribution and Accountability Protocol (CAAP).
+keywords:
+  - AI governance
+  - deterministic audit
+  - documentary accountability
+  - obligation extraction
+  - agentic AI
+  - regulatory compliance
