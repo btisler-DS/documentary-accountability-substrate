@@ -2,7 +2,7 @@
 
 **Version:** 1.0.1
 **DOI:** [10.5281/zenodo.19369623](https://doi.org/10.5281/zenodo.19369623)
-**License:** [CC BY-NC 4.0](./LICENSE)
+**License:** [CC BY 4.0](./LICENSE)
 **Author:** Bruce Tisler, Quantum Inquiry — ORCID [0009-0009-6344-5334](https://orcid.org/0009-0009-6344-5334)
 
 ---
@@ -64,8 +64,13 @@ DAS is instantiated by two working protocol implementations:
 
 ---
 
-## License
+## Licensing & Attribution
 
-Released under [CC BY-NC 4.0](./LICENSE). Non-commercial use only.
+- **Original research prose, specifications and diagrams:** [CC BY 4.0](LICENSE) ([LICENSE-DOCS](LICENSE-DOCS)).
+- **Attribution, scope and names:** [NOTICE](NOTICE). Changes must be indicated when CC BY 4.0 requires.
+- **External contributions:** [CLA.md](CLA.md) and [CONTRIBUTING.md](CONTRIBUTING.md); CLA acceptance requires manual verification.
+- **Separate proprietary commercial licensing:** https://tracestack.systems.
+
+This revision does not revoke permissions already granted for copies obtained under CC BY-NC 4.0.
 
 Repo structure and formatting prepared with programmer assistance. Conceptual definitions, legal framing, and white paper claims are author-controlled content by Bruce Tisler.
